@@ -1,7 +1,7 @@
 {
- "ts": "2026-11-30T06:59:07+08:00",
+ "ts": "2026-11-30T17:23:46+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 369,
+ "n_input": 365,
  "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
@@ -79,56 +79,10 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
-   "source": "财联社热门",
-   "time": "2026-11-30T06:58:54+08:00",
-   "url": "https://www.cls.cn/detail/2547311",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-11-30",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "梅朗雄称没有人能在军事上击败中国",
-   "source": "今日头条",
-   "time": "2026-11-30T06:44:17+08:00",
-   "url": "https://www.toutiao.com/trending/7713187886937751571/",
+   "title": "54.3%赞成！瑞士举行全民公投，允许向美国、日本出口战争物资",
+   "source": "凤凰网",
+   "time": "2026-11-30T17:23:41+08:00",
+   "url": "https://news.ifeng.com/c/8yTc89o1gzh",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -136,7 +90,7 @@
     {
      "sector": "军工",
      "stocks": [
-      "688788"
+      "688629"
      ]
     }
    ],
@@ -154,13 +108,49 @@
       "603885",
       "600115",
       "002928",
-      "300395"
+      "000697"
      ]
     },
     {
      "sector": "旅游",
      "stocks": [
-      "002627"
+      "603402"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-10-15",
+    "event_date": "2026-11-30",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "旧金山联储：美国长期通胀预期趋稳 美联储或无需急于加息应对油价上涨",
+   "source": "cls",
+   "time": "2026-11-30T17:17:05+08:00",
+   "url": "https://www.cls.cn/detail/2548397",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空机场",
+     "stocks": [
+      "600004",
+      "600009",
+      "600515",
+      "000089",
+      "600897",
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945"
      ]
     }
    ],
