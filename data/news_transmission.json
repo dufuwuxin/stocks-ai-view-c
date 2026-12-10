@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-10T11:18:45+08:00",
+ "ts": "2026-12-10T14:32:19+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 363,
- "n_transmissions": 9,
+ "n_input": 362,
+ "n_transmissions": 6,
  "n_rules": 16,
  "rules": [
   {
@@ -81,54 +81,8 @@
   {
    "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
    "source": "财联社热门",
-   "time": "2026-12-10T11:18:32+08:00",
+   "time": "2026-12-10T14:32:06+08:00",
    "url": "https://www.cls.cn/detail/2558013",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-10",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美联储加息在即，华尔街押注“先紧后松”，担忧紧缩过度",
-   "source": "财联社热门",
-   "time": "2026-12-10T11:18:32+08:00",
-   "url": "https://www.cls.cn/detail/2557702",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
    "direct_bear": [],
@@ -173,7 +127,7 @@
   {
    "title": "特朗普炮轰美联储加息：正竭尽所能扼杀美国经济！",
    "source": "财联社热门",
-   "time": "2026-12-10T11:18:32+08:00",
+   "time": "2026-12-10T14:32:06+08:00",
    "url": "https://www.cls.cn/detail/2558031",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
@@ -217,42 +171,39 @@
    }
   },
   {
-   "title": "美联储加息落地金价跳水",
-   "source": "微博热搜",
-   "time": "2026-12-10T11:14:16+08:00",
-   "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF%E8%90%BD%E5%9C%B0%E9%87%91%E4%BB%B7%E8%B7%B3%E6%B0%B4&t=31&band_rank=25&Refer=top",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
+   "title": "巴基斯坦空袭阿富汗后，阿方发动报复性空袭，两国矛盾为何持续难以化解？阿巴冲突将如何发展？",
+   "source": "知乎热榜",
+   "time": "2026-12-10T14:32:09+08:00",
+   "url": "https://www.zhihu.com/question/2113908398181966361",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
    "direct_bull": [],
-   "inverse_bull": [
+   "inverse_bull": [],
+   "inverse_bear": [
     {
-     "sector": "银行",
+     "sector": "航空",
      "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "688297"
      ]
     },
     {
-     "sector": "保险",
+     "sector": "旅游",
      "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
+      "300859",
+      "000978"
      ]
     }
    ],
-   "inverse_bear": [],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
@@ -263,56 +214,10 @@
    }
   },
   {
-   "title": "美联储加息黄金为何异动",
-   "source": "今日头条",
-   "time": "2026-12-10T11:02:04+08:00",
-   "url": "https://www.toutiao.com/trending/7717465324404084278/",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-10",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美联储加息 对你我钱袋子有何影响",
-   "source": "百度热搜",
-   "time": "2026-12-10T11:18:37+08:00",
-   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF+%E5%AF%B9%E4%BD%A0%E6%88%91%E9%92%B1%E8%A2%8B%E5%AD%90%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D",
+   "title": "专家称美联储加息对A股影响不大",
+   "source": "抖音热点",
+   "time": "2026-12-10T14:32:11+08:00",
+   "url": "https://www.douyin.com/hot/2793664",
    "transmission_id": "rate_hike",
    "label": "加息/紧缩",
    "direct_bear": [],
@@ -357,19 +262,12 @@
   {
    "title": "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”",
    "source": "凤凰网",
-   "time": "2026-12-10T11:18:39+08:00",
+   "time": "2026-12-10T14:32:14+08:00",
    "url": "https://news.ifeng.com/c/8yjUtBf2JQv",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "688511"
-     ]
-    }
-   ],
+   "direct_bull": [],
    "inverse_bull": [],
    "inverse_bear": [
     {
@@ -405,10 +303,10 @@
    }
   },
   {
-   "title": "失业断供 房子一定会被拍卖吗",
-   "source": "百度热搜",
-   "time": "2026-12-10T11:18:37+08:00",
-   "url": "https://www.baidu.com/s?wd=%E5%A4%B1%E4%B8%9A%E6%96%AD%E4%BE%9B+%E6%88%BF%E5%AD%90%E4%B8%80%E5%AE%9A%E4%BC%9A%E8%A2%AB%E6%8B%8D%E5%8D%96%E5%90%97",
+   "title": "普京年度记者会将举行，美国记者不出席，担心俄采取对等制裁",
+   "source": "凤凰网",
+   "time": "2026-12-10T14:32:14+08:00",
+   "url": "https://original.ifeng.com/c/8yjr0MWoBRf",
    "transmission_id": "export_control",
    "label": "出口管制/制裁",
    "direct_bear": [],
@@ -417,35 +315,8 @@
     {
      "sector": "半导体设备",
      "stocks": [
-      "301583"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-10",
-    "matched_codes": []
-   },
-   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
-  },
-  {
-   "title": "美财长现场回怼记者：为什么要制裁中国？中国是很好的合作伙伴",
-   "source": "澎湃新闻",
-   "time": "2026-12-10T11:18:39+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34659154",
-   "transmission_id": "export_control",
-   "label": "出口管制/制裁",
-   "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "半导体设备",
-     "stocks": [
-      "301583"
+      "688797",
+      "688785"
      ]
     }
    ],
