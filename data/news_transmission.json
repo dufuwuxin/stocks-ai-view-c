@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-14T23:12:49+08:00",
+ "ts": "2026-12-15T21:08:34+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 365,
- "n_transmissions": 2,
+ "n_input": 364,
+ "n_transmissions": 1,
  "n_rules": 16,
  "rules": [
   {
@@ -79,53 +79,10 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "美国圣路易斯联储主席Musalem：经济强劲，劳动力市场处于平衡状态。\n\n对经济最有利的做法是把通胀降下来。\n\n我的感觉是，金融条件并不具有限制性。\n\n9月和12月的加息是为了移除",
-   "source": "华尔街见闻",
-   "time": "2026-12-14T22:43:39+08:00",
-   "url": "https://wallstreetcn.com/livenews/3214970",
-   "transmission_id": "rate_cut",
-   "label": "降息/宽松",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "科技",
-     "stocks": [
-      "688381"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-14",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "特朗普抵达迈阿密：将讨论贸易、战争与和平",
+   "title": "伊朗警告以色列新政府：若再次发动战争，将在几个月内垮台",
    "source": "凤凰网",
-   "time": "2026-12-14T23:02:38+08:00",
-   "url": "https://news.ifeng.com/c/8yqTFIfkQ9s",
+   "time": "2026-12-15T21:08:28+08:00",
+   "url": "https://original.ifeng.com/c/8ys3WXG1Jh0",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -133,7 +90,7 @@
     {
      "sector": "军工",
      "stocks": [
-      "688311"
+      "600562"
      ]
     }
    ],
@@ -151,7 +108,7 @@
       "603885",
       "600115",
       "002928",
-      "002985"
+      "600316"
      ]
     }
    ],
@@ -160,7 +117,7 @@
     "status": "insufficient",
     "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
     "trade_date": "2026-10-15",
-    "event_date": "2026-12-14",
+    "event_date": "2026-12-15",
     "matched_codes": []
    }
   }
