@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-17T14:51:37+08:00",
+ "ts": "2026-12-17T21:52:58+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 359,
- "n_transmissions": 4,
+ "n_input": 361,
+ "n_transmissions": 2,
  "n_rules": 16,
  "rules": [
   {
@@ -79,179 +79,14 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
-   "source": "财联社热门",
-   "time": "2026-12-17T14:22:35+08:00",
-   "url": "https://www.cls.cn/detail/2564337",
-   "transmission_id": "semi_down",
-   "label": "半导体下跌",
-   "direct_bear": [
-    {
-     "sector": "半导体",
-     "stocks": [
-      "600877"
-     ]
-    },
-    {
-     "sector": "芯片",
-     "stocks": [
-      "688209",
-      "300620",
-      "600877"
-     ]
-    }
-   ],
-   "direct_bull": [],
-   "inverse_bull": [
-    {
-     "sector": "半导体设备",
-     "stocks": [
-      "600877"
-     ]
-    },
-    {
-     "sector": "半导体材料",
-     "stocks": [
-      "600877"
-     ]
-    }
-   ],
-   "inverse_bear": [],
-   "hedge": [
-    {
-     "sector": "银行",
-     "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    }
-   ],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-17",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "火箭雄鹿爆发冲突",
-   "source": "微博热搜",
-   "time": "2026-12-17T14:35:06+08:00",
-   "url": "https://s.weibo.com/weibo?q=%23%E7%81%AB%E7%AE%AD%E9%9B%84%E9%B9%BF%E7%88%86%E5%8F%91%E5%86%B2%E7%AA%81%23&t=31&band_rank=30&Refer=top",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
+   "title": "财联社12月17日电，国内商品期货夜盘开盘多数上涨，聚乙烯涨近4%，原油涨3.8%，沪银涨3.58%，乙二醇涨3.37%，甲醇涨3.13%，燃油涨2.86%，沪锌涨1.74%。",
+   "source": "财联社电报",
+   "time": "2026-12-17T21:32:14+08:00",
+   "url": "https://www.cls.cn/detail/2565331",
+   "transmission_id": "oil_up",
+   "label": "油价上涨",
    "direct_bear": [],
    "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "002935",
-      "001229",
-      "600877"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "002389"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-17",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "当战争进入“三无”时代｜致命“风筝线”：不发电波的无人机，如何穿越防线？",
-   "source": "澎湃新闻",
-   "time": "2026-12-17T14:51:31+08:00",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34653247",
-   "transmission_id": "geopolitics",
-   "label": "地缘冲突",
-   "direct_bear": [],
-   "direct_bull": [
-    {
-     "sector": "军工",
-     "stocks": [
-      "002935",
-      "001229",
-      "600877"
-     ]
-    }
-   ],
-   "inverse_bull": [],
-   "inverse_bear": [
-    {
-     "sector": "航空",
-     "stocks": [
-      "601021",
-      "000099",
-      "600221",
-      "601111",
-      "900945",
-      "600029",
-      "603885",
-      "600115",
-      "002928",
-      "002389"
-     ]
-    },
-    {
-     "sector": "旅游",
-     "stocks": [
-      "600706"
-     ]
-    }
-   ],
-   "hedge": [],
-   "flow_evidence": {
-    "status": "insufficient",
-    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
-    "trade_date": "2026-10-15",
-    "event_date": "2026-12-17",
-    "matched_codes": []
-   }
-  },
-  {
-   "title": "美国“恐怖数据”零增长背后：油价大跌掩盖消费强劲 加息压力难消",
-   "source": "财联社热门",
-   "time": "2026-12-17T14:22:35+08:00",
-   "url": "https://www.cls.cn/detail/2564212",
-   "transmission_id": "oil_down",
-   "label": "油价下跌",
-   "direct_bear": [
     {
      "sector": "油服工程",
      "stocks": [
@@ -259,8 +94,8 @@
      ]
     }
    ],
-   "direct_bull": [],
-   "inverse_bull": [
+   "inverse_bull": [],
+   "inverse_bear": [
     {
      "sector": "航空机场",
      "stocks": [
@@ -277,7 +112,6 @@
      ]
     }
    ],
-   "inverse_bear": [],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
@@ -286,6 +120,34 @@
     "event_date": "2026-12-17",
     "matched_codes": []
    }
+  },
+  {
+   "title": "美商务部长将就芯片出口管制接受国会质询",
+   "source": "凤凰网",
+   "time": "2026-12-17T21:39:41+08:00",
+   "url": "https://original.ifeng.com/c/8yw1zPxI14F",
+   "transmission_id": "export_control",
+   "label": "出口管制/制裁",
+   "direct_bear": [],
+   "direct_bull": [],
+   "inverse_bull": [
+    {
+     "sector": "半导体设备",
+     "stocks": [
+      "600877"
+     ]
+    }
+   ],
+   "inverse_bear": [],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-10-15",
+    "event_date": "2026-12-17",
+    "matched_codes": []
+   },
+   "note": "制裁对本土供应链是国产替代逻辑, 双向: 依赖进口的环节 bear"
   }
  ]
 }
