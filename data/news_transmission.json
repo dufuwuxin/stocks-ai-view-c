@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-22T15:16:49+08:00",
+ "ts": "2026-12-22T23:04:59+08:00",
  "engine": "news_transmission v1 (消息传导: 坏消息利好谁)",
- "n_input": 367,
- "n_transmissions": 4,
+ "n_input": 374,
+ "n_transmissions": 6,
  "n_rules": 16,
  "rules": [
   {
@@ -79,10 +79,10 @@
  "caveat": "传导关系是规则先验, 非实证; 行为标签要求新闻与资金同交易日, 缺失不判定。Research reference only, not investment advice.",
  "transmissions": [
   {
-   "title": "特朗普女婿向欧洲下达最后通牒：若欧洲不能与俄罗斯达成相关协议 美国在俄乌冲突结束后将不会考虑向乌克兰提供安全保障",
+   "title": "财联社12月22日电，也门胡塞武装称袭击了沙特吉赞一处军事基地。",
    "source": "财联社电报",
-   "time": "2026-12-22T14:58:26+08:00",
-   "url": "https://www.cls.cn/detail/2568831",
+   "time": "2026-12-22T22:47:30+08:00",
+   "url": "https://www.cls.cn/detail/2569459",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -128,42 +128,45 @@
    }
   },
   {
-   "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
+   "title": "美银：混乱的地缘政治局势增加油价波动风险",
    "source": "财联社电报",
-   "time": "2026-12-22T14:58:26+08:00",
-   "url": "https://www.cls.cn/detail/2568782",
-   "transmission_id": "rate_hike",
-   "label": "加息/紧缩",
+   "time": "2026-12-22T22:47:30+08:00",
+   "url": "https://www.cls.cn/detail/2569456",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
    "direct_bear": [],
-   "direct_bull": [],
-   "inverse_bull": [
+   "direct_bull": [
     {
-     "sector": "银行",
+     "sector": "军工",
      "stocks": [
-      "601328",
-      "601398",
-      "601288",
-      "601988",
-      "601939",
-      "601658",
-      "601166",
-      "601916",
-      "600036",
-      "600000"
-     ]
-    },
-    {
-     "sector": "保险",
-     "stocks": [
-      "601318",
-      "601601",
-      "601628",
-      "601319",
-      "601336"
+      "603712"
      ]
     }
    ],
-   "inverse_bear": [],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    }
+   ],
    "hedge": [],
    "flow_evidence": {
     "status": "insufficient",
@@ -174,10 +177,108 @@
    }
   },
   {
-   "title": "俄官员：欧洲计划与俄发生大规模冲突",
-   "source": "今日头条",
-   "time": "2026-12-22T15:04:14+08:00",
-   "url": "https://www.toutiao.com/trending/7721928820236763657/",
+   "title": "财联社12月22日电，美国参议院小组委员会据悉要求美国国防部长赫格塞思于1月12日就伊朗战争作证。",
+   "source": "财联社电报",
+   "time": "2026-12-22T22:47:30+08:00",
+   "url": "https://www.cls.cn/detail/2569445",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "603712"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-10-15",
+    "event_date": "2026-12-22",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "美国国防部长赫格塞思被要求1月12日就（美国+以色列发动的）伊朗战争出席参议院听证会。（纽约时报）",
+   "source": "华尔街见闻",
+   "time": "2026-12-22T22:36:58+08:00",
+   "url": "https://wallstreetcn.com/livenews/3219204",
+   "transmission_id": "geopolitics",
+   "label": "地缘冲突",
+   "direct_bear": [],
+   "direct_bull": [
+    {
+     "sector": "军工",
+     "stocks": [
+      "603712"
+     ]
+    }
+   ],
+   "inverse_bull": [],
+   "inverse_bear": [
+    {
+     "sector": "航空",
+     "stocks": [
+      "601021",
+      "000099",
+      "600221",
+      "601111",
+      "900945",
+      "600029",
+      "603885",
+      "600115",
+      "002928",
+      "600009"
+     ]
+    },
+    {
+     "sector": "旅游",
+     "stocks": [
+      "000796"
+     ]
+    }
+   ],
+   "hedge": [],
+   "flow_evidence": {
+    "status": "insufficient",
+    "source": "dc_stock_flow,em_fflow_rank,em_index_flow,em_sector_flow",
+    "trade_date": "2026-10-15",
+    "event_date": "2026-12-22",
+    "matched_codes": []
+   }
+  },
+  {
+   "title": "记者世界回顾2026巴以冲突",
+   "source": "B站热搜",
+   "time": "2026-12-22T22:48:21+08:00",
+   "url": "https://search.bilibili.com/all?keyword=%E8%AE%B0%E8%80%85%E4%B8%96%E7%95%8C%E5%9B%9E%E9%A1%BE2026%E5%B7%B4%E4%BB%A5%E5%86%B2%E7%AA%81",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
    "direct_bear": [],
@@ -225,7 +326,7 @@
   {
    "title": "假扮弱势群体、编造冲突剧情，五类短视频虚假人设乱象被整治",
    "source": "澎湃新闻",
-   "time": "2026-12-22T15:16:43+08:00",
+   "time": "2026-12-22T23:04:53+08:00",
    "url": "https://www.thepaper.cn/newsDetail_forward_34758899",
    "transmission_id": "geopolitics",
    "label": "地缘冲突",
